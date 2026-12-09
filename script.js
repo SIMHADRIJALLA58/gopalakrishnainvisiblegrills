@@ -649,7 +649,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         /* BUSINESS WHATSAPP NUMBER */
 
-        const whatsappNumber = "919900009388";
+        const whatsappNumber = "919900009488";
 
 
         /* WHATSAPP MESSAGE */

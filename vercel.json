@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "gopalakrishnainvisiblegrills.vercel.app"
+        }
+      ],
+      "destination": "https://gopalakrishnainvisiblegrills.in/$1",
+      "permanent": true
+    }
+  ]
+}
